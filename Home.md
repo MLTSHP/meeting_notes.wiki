@@ -4,4 +4,4 @@ Welcome! This is the **Meeting Notes** wiki.
 
 ## General technology
 
-[March 18, 2017](https://github.com/MLTSHP/meeting_notes/wiki/20170318-General-technology) - Intro, welcome and working groups
+[March 18, 2017](https://github.com/MLTSHP/meeting_notes/wiki/March-18,-2017---General-technology) - Intro, welcome and working groups
