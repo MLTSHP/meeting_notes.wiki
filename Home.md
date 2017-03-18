@@ -1,4 +1,4 @@
-Welcome! When we tried to put these notes in one of the main wikis, we thought that it would make searching the main wiki impossible. So we created a separate little repo just for this content. 
+Welcome! This is the **Meeting Notes** wiki. 
 
 ## Steering committee
 
