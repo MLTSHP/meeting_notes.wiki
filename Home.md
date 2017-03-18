@@ -4,4 +4,4 @@ Welcome! When we tried to put these notes in one of the main wikis, we thought t
 
 ## General technology
 
-[2017-03-18](https://github.com/MLTSHP/meeting_notes/wiki/20170318-General-technology)
+[March 18, 2017](https://github.com/MLTSHP/meeting_notes/wiki/20170318-General-technology) - Intro, welcome and working groups
