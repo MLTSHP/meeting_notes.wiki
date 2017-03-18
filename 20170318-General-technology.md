@@ -76,7 +76,7 @@
     - State of the platform
         + Brad is current maintainer w/ commit rights / deploy access
         + Dependencies listed here (https://mlkshk-v2.slack.com/files/bradchoate/F4L0A4CUA/requirements_txt.txt)
-            * Python3/Tornado/MySQL. Stripe for payments
+            * Python2/Tornado/MySQL. Stripe for payments
         + References to mlkshk have been changed to mltshp
             * Imported to Gitlab (https://gitlab.com/mltshp/mlkshk)
             * Please check it out, read the README, get the tests running
