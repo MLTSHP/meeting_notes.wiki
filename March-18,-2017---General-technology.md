@@ -23,11 +23,11 @@
 
 ## Critical dates
 
-03/25 - [mltshp] Reconvene working groups, at least one per group
-03/23 - [mltshp] Need to get hosting accounts registered under umbrella org
-04/01 - [mlkshk] Disable uploads
-04/15 - [mltshp] Last date we can get accounts/imports and still stay online
-05/01 - [mlkshk] Site is officially goes offline
+* 03/25 - [mltshp] Reconvene working groups, at least one per group
+* 03/23 - [mltshp] Need to get hosting accounts registered under umbrella org
+* 04/01 - [mlkshk] Disable uploads
+* 04/15 - [mltshp] Last date we can get accounts/imports and still stay online
+* 05/01 - [mlkshk] Site is officially goes offline
 
 ## Decisions
 
