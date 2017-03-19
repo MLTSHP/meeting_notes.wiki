@@ -16,7 +16,7 @@
     - New AWS account after Weds meeting with lawyer friends
     - Mlkshk.com will not be transferred or redirected; will expire 4/13
 * Schedule for next 6 weeks
-    - Join a working group!
+    - Join a working group on Slack!
         + #front-end, #python, #hosting, #docs, #database
     - Each group will make a timeline of next 6 weeks
     - Each group will list minimum features needed to launch
