@@ -7,7 +7,9 @@
 ## Working Group Reports
 
 ### #hosting
-* linode, etc [sorry Brad, please fill in]
+* New stack vs old stack diagram can be found [here](https://www.icloud.com/keynote/0LpBbK5IgfzTSrjMsrtlqm30Q#MLKSHK_and_MLTSHP_Stacks)
+* New stack is mostly built on Linode and should be operational sometime today (working through a networking issue with the Docker container presently)
+* We have a [#beta-testers](https://mlkshk-v2.slack.com/messages/C4PKQMQMR/) channel for those that want to kick the tires a bit.
 
 ### #python
 * python code is good
