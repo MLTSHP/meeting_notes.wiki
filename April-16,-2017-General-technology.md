@@ -1,5 +1,7 @@
 Notes
 
+Attendees: Brad Choate, Patrick Thomson, Scott Vandehey, Shane Doucette, Chad Vosechu (late), Jess Burgheimer (late)
+
 # TL;DR - 
 
 * Hitlist is down to three items, need devs to help out!
@@ -16,6 +18,8 @@ Notes
 
 ## Dev team updates 
 
+* Build process and testing has been been coming along.
+* Brad has started a branch to do MLKSHK to MLTSHP migration work.
 * TravisCI up and running, merging today
 * Must have list: https://github.com/MLTSHP/mltshp_migration/wiki/MLTSHP-Launch-Hitlist
     - New user workflow/migration (~7 Brad days)
