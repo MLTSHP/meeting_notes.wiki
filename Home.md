@@ -2,6 +2,8 @@ Welcome! This is the **Meeting Notes** wiki.
 
 ## Steering committee
 
+* [May 7, 2017](https://github.com/MLTSHP/meeting_notes/wiki/May-7,-2017)
+
 ## General technology
 
 * [April 29, 2017](https://github.com/MLTSHP/meeting_notes/wiki/April-29,-2017---General-technology) - Workflow nearing beta, hotlinking deprioritized, design team working on replacing images and responsive layout
