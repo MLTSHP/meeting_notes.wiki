@@ -5,7 +5,7 @@ Welcome! This is the **Meeting Notes** wiki.
 * [May 7, 2017](https://github.com/MLTSHP/meeting_notes/wiki/May-7,-2017)
 
 ## General technology
-
+* [May 20, 2017] (https://github.com/MLTSHP/meeting_notes/wiki/May-20,-2017---debrief-and-reports-on-current-operations) - Post-launch!
 * [May 13, 2017](https://github.com/MLTSHP/meeting_notes/wiki/May-13,-2017--Tech-Meeting-Notes) - Pre-launch!
 * [April 29, 2017](https://github.com/MLTSHP/meeting_notes/wiki/April-29,-2017---General-technology) - Workflow nearing beta, hotlinking deprioritized, design team working on replacing images and responsive layout
 * April 23, 2017 - No meeting
